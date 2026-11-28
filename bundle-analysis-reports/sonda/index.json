@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-11-05T12:49:53.114Z",
+    "generatedAt": "2026-11-28T11:56:56.327Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 6502,
-      "gzip": 1573,
+      "uncompressed": 6666,
+      "gzip": 1576,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
     },
@@ -44,8 +44,8 @@
       "kind": "asset",
       "name": "dist/dpuse-presenter-samples.es.js",
       "type": "script",
-      "uncompressed": 19629,
-      "gzip": 6052,
+      "uncompressed": 20279,
+      "gzip": 5980,
       "brotli": 0
     },
     {
@@ -53,15 +53,15 @@
       "name": "node_modules/@dpuse/dpuse-shared/dist/dpuse-shared.es.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 73702
+      "uncompressed": 73943
     },
     {
       "kind": "chunk",
       "name": "node_modules/@dpuse/dpuse-shared/dist/dpuse-shared.es.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 9094,
-      "gzip": 2842,
+      "uncompressed": 9582,
+      "gzip": 2766,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
     },
@@ -111,8 +111,8 @@
       "name": "src/sampleData/phoria2SampleData.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1602,
-      "gzip": 733,
+      "uncompressed": 1600,
+      "gzip": 734,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
     }
