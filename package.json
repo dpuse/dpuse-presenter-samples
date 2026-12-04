@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-presenter-samples",
-    "version": "1.0.122",
+    "version": "1.0.123",
     "private": false,
     "description": "A library that implements the samples presenter in accordance with the Data Positioning presenter interface.",
     "license": "MIT",
@@ -82,6 +82,6 @@
         "vite": "^8.4.0",
         "vite-plugin-dts": "^5.1.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.169.0"
+        "wrangler": "^4.171.0"
     }
 }
