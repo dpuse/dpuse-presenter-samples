@@ -65,7 +65,7 @@
         "@dpuse/dpuse-shared": "^1.0.257"
     },
     "devDependencies": {
-        "@dpuse/dpuse-development": "^1.1.105",
+        "@dpuse/dpuse-development": "^1.1.111",
         "@dpuse/dpuse-tool-d3-visualiser": "^1.0.148",
         "@dpuse/dpuse-tool-micromark-markdown-parser": "^1.0.106",
         "@dpuse/dpuse-tool-phoria2-visualiser": "^1.0.10",
