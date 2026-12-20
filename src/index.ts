@@ -1,17 +1,19 @@
 // ── DPUse Framework
-import type { ComponentReferenceConfig, HighlightingMarkdownParserInterface } from '@dpuse/dpuse-shared';
-import { loadTool, type ToolConfig } from '@dpuse/dpuse-shared';
-import type { LocalisedReference, PresentationConfig, PresenterConfig, PresenterInterface } from '@dpuse/dpuse-shared';
-
-// ── DPUse Tools
-import type { Tool as D3Tool } from '@dpuse/dpuse-tool-d3-visualiser';
-import type { Tool as Phoria2Tool, Phoria2View } from '@dpuse/dpuse-tool-phoria2-visualiser';
+import type { BarChartVisualiserInterface, ChordDiagramVisualiserInterface, ComponentReferenceConfig } from '@dpuse/dpuse-shared';
+import type { HighlightingMarkdownParserInterface, LocalisedReference, NetworkTopologyVisualiserInterface } from '@dpuse/dpuse-shared';
+import { loadTool, type ToolConfig, type VisualiserView } from '@dpuse/dpuse-shared';
+import type { PresentationConfig, PresenterConfig, PresenterInterface, SankeyDiagramVisualiserInterface } from '@dpuse/dpuse-shared';
 
 // ── Data
 import config from '~/config.json';
 import configPresentations from '~/configPresentations.json';
 import { networkTopologySampleData } from '@/sampleData/phoria2SampleData';
 import { barChartSampleData, chordDiagramSampleData, sankeyDiagramSampleData } from '@/sampleData/d3SampleData';
+
+// ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+// What the presenter asks of the d3 tool: each kind of sample it draws with it.
+type D3Tool = BarChartVisualiserInterface & ChordDiagramVisualiserInterface & SankeyDiagramVisualiserInterface;
 
 // ── Presenters ───────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -23,8 +25,8 @@ export class Presenter implements PresenterInterface {
 
     d3Tool?: D3Tool;
     micromarkTool?: HighlightingMarkdownParserInterface;
-    phoria2Tool?: Phoria2Tool;
-    phoria2View?: Phoria2View | undefined; // The phoria2 sample on screen, which holds a WebGL context until it is destroyed.
+    phoria2Tool?: NetworkTopologyVisualiserInterface;
+    phoria2View?: VisualiserView | undefined; // The phoria2 sample on screen, which holds a WebGL context until it is destroyed.
 
     constructor(toolConfigs: ToolConfig[], colorModeId: string, sanitizeHTML: (html: string) => string) {
         this.config = config as PresenterConfig;
@@ -93,10 +95,10 @@ export class Presenter implements PresenterInterface {
                 await this.d3Tool.renderSankeyDiagram(sankeyDiagramSampleData, renderTo);
                 break;
             case 'd3/barChartTanStack':
-                await this.d3Tool.renderTanStackCharts(barChartSampleData, renderTo);
+                await this.d3Tool.renderBarChart(barChartSampleData, renderTo);
                 break;
             case 'phoria2/networkTopology':
-                this.phoria2Tool ??= await loadTool<Phoria2Tool>(this.toolConfigs, 'phoria2-visualiser');
+                this.phoria2Tool ??= await loadTool<NetworkTopologyVisualiserInterface>(this.toolConfigs, 'phoria2-visualiser');
                 this.phoria2View = await this.phoria2Tool.renderNetworkTopology(networkTopologySampleData, renderTo);
                 break;
         }

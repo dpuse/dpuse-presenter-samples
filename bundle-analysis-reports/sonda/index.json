@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-12-20T11:23:02.126Z",
+    "generatedAt": "2026-12-20T12:11:56.844Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -44,8 +44,8 @@
       "kind": "asset",
       "name": "dist/dpuse-presenter-samples.es.js",
       "type": "script",
-      "uncompressed": 20030,
-      "gzip": 5948,
+      "uncompressed": 20024,
+      "gzip": 5946,
       "brotli": 0
     },
     {
@@ -61,7 +61,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 9460,
-      "gzip": 2764,
+      "gzip": 2762,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
     },
@@ -70,14 +70,14 @@
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2482
+      "uncompressed": 2476
     },
     {
       "kind": "chunk",
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1421,
+      "uncompressed": 1415,
       "gzip": 578,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
@@ -95,7 +95,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1000,
-      "gzip": 327,
+      "gzip": 326,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
     },
@@ -112,7 +112,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1589,
-      "gzip": 727,
+      "gzip": 726,
       "brotli": 0,
       "parent": "dist/dpuse-presenter-samples.es.js"
     }

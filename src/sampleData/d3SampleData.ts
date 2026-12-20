@@ -1,5 +1,5 @@
-// ── DPUse Tools
-import type { BarChartData, ChordDiagramData, SankeyDiagramData } from '@dpuse/dpuse-tool-d3-visualiser';
+// ── DPUse Framework
+import type { BarChartData, ChordDiagramData, SankeyDiagramData } from '@dpuse/dpuse-shared';
 
 // ── Sample Data ──────────────────────────────────────────────────────────────────────────────────────────────────────
 

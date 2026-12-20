@@ -13,7 +13,7 @@ const tools = vi.hoisted(() => ({
     d3: {
         renderChordDiagram: vi.fn(),
         renderSankeyDiagram: vi.fn(),
-        renderTanStackCharts: vi.fn()
+        renderBarChart: vi.fn()
     },
     micromark: { highlight: vi.fn(), render: vi.fn(), setColorMode: vi.fn() },
     phoria2: { renderNetworkTopology: vi.fn() }
@@ -65,7 +65,7 @@ describe('Presenter', () => {
     });
 
     it.each([
-        ['d3/barChartTanStack', 'renderTanStackCharts'],
+        ['d3/barChartTanStack', 'renderBarChart'],
         ['d3/chordDiagram', 'renderChordDiagram'],
         ['d3/sankeyDiagram', 'renderSankeyDiagram']
     ] as const)('renders the %s sample into a chart container', async (path, methodName) => {

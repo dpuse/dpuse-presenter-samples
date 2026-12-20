@@ -1,5 +1,5 @@
-// ── DPUse Tools
-import type { NetworkTopologyData, NetworkTopologyNode, NetworkTopologyStatusId } from '@dpuse/dpuse-tool-phoria2-visualiser';
+// ── DPUse Framework
+import type { NetworkTopologyData, NetworkTopologyNode, NetworkTopologyStatusId } from '@dpuse/dpuse-shared';
 
 // ── Constants ────────────────────────────────────────────────────────────────────────────────────────────────────────
 
