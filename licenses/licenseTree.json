@@ -1,5 +1,5 @@
 {
-  "version": "1.0.123",
+  "version": "1.0.124",
   "name": "@dpuse/dpuse-presenter-samples",
   "dependencies": {
     "@dpuse/dpuse-development": {
@@ -123,7 +123,7 @@
           }
         },
         "@dpuse/dpuse-shared": {
-          "version": "1.0.282"
+          "version": "1.0.283"
         },
         "npm-check-updates": {
           "version": "23.1.1",
@@ -199,8 +199,8 @@
       }
     },
     "@dpuse/dpuse-shared": {
-      "version": "1.0.282",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.282.tgz",
+      "version": "1.0.283",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.283.tgz",
       "overridden": false,
       "dependencies": {
         "file-type": {
@@ -269,28 +269,28 @@
       }
     },
     "@dpuse/dpuse-tool-d3-visualiser": {
-      "version": "1.0.148",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-tool-d3-visualiser/-/dpuse-tool-d3-visualiser-1.0.148.tgz",
+      "version": "1.0.151",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-tool-d3-visualiser/-/dpuse-tool-d3-visualiser-1.0.151.tgz",
       "overridden": false,
       "dependencies": {
         "@dagrejs/dagre": {
-          "version": "3.1.4",
-          "resolved": "https://registry.npmjs.org/@dagrejs/dagre/-/dagre-3.1.4.tgz",
+          "version": "3.1.5",
+          "resolved": "https://registry.npmjs.org/@dagrejs/dagre/-/dagre-3.1.5.tgz",
           "overridden": false,
           "dependencies": {
             "@dagrejs/graphlib": {
-              "version": "4.0.8",
-              "resolved": "https://registry.npmjs.org/@dagrejs/graphlib/-/graphlib-4.0.8.tgz",
+              "version": "4.1.0",
+              "resolved": "https://registry.npmjs.org/@dagrejs/graphlib/-/graphlib-4.1.0.tgz",
               "overridden": false
             }
           }
         },
         "@dpuse/dpuse-shared": {
-          "version": "1.0.282"
+          "version": "1.0.283"
         },
         "@tanstack/charts": {
-          "version": "1.5.0",
-          "resolved": "https://registry.npmjs.org/@tanstack/charts/-/charts-1.5.0.tgz",
+          "version": "1.5.1",
+          "resolved": "https://registry.npmjs.org/@tanstack/charts/-/charts-1.5.1.tgz",
           "overridden": false,
           "dependencies": {
             "@angular/core": {},
@@ -335,8 +335,8 @@
               }
             },
             "@types/d3-shape": {
-              "version": "3.1.8",
-              "resolved": "https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz",
+              "version": "3.2.0",
+              "resolved": "https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.2.0.tgz",
               "overridden": false,
               "dependencies": {
                 "@types/d3-path": {
@@ -385,7 +385,7 @@
               "overridden": false,
               "dependencies": {
                 "d3-array": {
-                  "version": "3.2.5"
+                  "version": "3.2.4"
                 }
               }
             },
@@ -524,8 +524,8 @@
           }
         },
         "@unovis/ts": {
-          "version": "1.8.1",
-          "resolved": "https://registry.npmjs.org/@unovis/ts/-/ts-1.8.1.tgz",
+          "version": "1.9.0",
+          "resolved": "https://registry.npmjs.org/@unovis/ts/-/ts-1.9.0.tgz",
           "overridden": false,
           "dependencies": {
             "@maplibre/maplibre-gl-style-spec": {
@@ -576,7 +576,7 @@
               "overridden": false,
               "dependencies": {
                 "@types/d3-selection": {
-                  "version": "3.0.13"
+                  "version": "3.0.14"
                 }
               }
             },
@@ -586,7 +586,7 @@
               "overridden": false,
               "dependencies": {
                 "@types/d3-selection": {
-                  "version": "3.0.13"
+                  "version": "3.0.14"
                 }
               }
             },
@@ -606,7 +606,7 @@
               "overridden": false,
               "dependencies": {
                 "@types/d3-selection": {
-                  "version": "3.0.13"
+                  "version": "3.0.14"
                 }
               }
             },
@@ -655,12 +655,19 @@
               }
             },
             "@types/d3-selection": {
-              "version": "3.0.13",
-              "resolved": "https://registry.npmjs.org/@types/d3-selection/-/d3-selection-3.0.13.tgz",
+              "version": "3.0.14",
+              "resolved": "https://registry.npmjs.org/@types/d3-selection/-/d3-selection-3.0.14.tgz",
               "overridden": false
             },
             "@types/d3-shape": {
-              "version": "3.1.8"
+              "version": "3.1.8",
+              "resolved": "https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@types/d3-path": {
+                  "version": "3.1.1"
+                }
+              }
             },
             "@types/d3-timer": {
               "version": "3.0.2",
@@ -673,7 +680,7 @@
               "overridden": false,
               "dependencies": {
                 "@types/d3-selection": {
-                  "version": "3.0.13"
+                  "version": "3.0.14"
                 }
               }
             },
@@ -686,7 +693,7 @@
                   "version": "3.0.4"
                 },
                 "@types/d3-selection": {
-                  "version": "3.0.13"
+                  "version": "3.0.14"
                 }
               }
             },
@@ -826,14 +833,7 @@
               "overridden": false
             },
             "d3-array": {
-              "version": "3.2.5",
-              "resolved": "https://registry.npmjs.org/d3-array/-/d3-array-3.2.5.tgz",
-              "overridden": false,
-              "dependencies": {
-                "internmap": {
-                  "version": "2.0.3"
-                }
-              }
+              "version": "3.2.4"
             },
             "d3-axis": {
               "version": "3.0.1",
@@ -841,26 +841,7 @@
               "overridden": false
             },
             "d3-brush": {
-              "version": "3.0.1",
-              "resolved": "https://registry.npmjs.org/d3-brush/-/d3-brush-3.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "d3-dispatch": {
-                  "version": "3.0.2"
-                },
-                "d3-drag": {
-                  "version": "3.0.1"
-                },
-                "d3-interpolate": {
-                  "version": "3.0.2"
-                },
-                "d3-selection": {
-                  "version": "3.0.1"
-                },
-                "d3-transition": {
-                  "version": "3.0.2"
-                }
-              }
+              "version": "3.0.0"
             },
             "d3-chord": {
               "version": "3.0.2",
@@ -899,22 +880,15 @@
                   "overridden": false
                 },
                 "d3-array": {
-                  "version": "3.2.5"
+                  "version": "3.2.4"
                 },
                 "d3-geo": {
-                  "version": "3.1.2"
+                  "version": "3.1.1"
                 }
               }
             },
             "d3-geo": {
-              "version": "3.1.2",
-              "resolved": "https://registry.npmjs.org/d3-geo/-/d3-geo-3.1.2.tgz",
-              "overridden": false,
-              "dependencies": {
-                "d3-array": {
-                  "version": "3.2.5"
-                }
-              }
+              "version": "3.1.1"
             },
             "d3-hierarchy": {
               "version": "3.1.3"
@@ -990,8 +964,8 @@
               "overridden": false
             },
             "maplibre-gl": {
-              "version": "6.20.0",
-              "resolved": "https://registry.npmjs.org/maplibre-gl/-/maplibre-gl-6.20.0.tgz",
+              "version": "6.23.0",
+              "resolved": "https://registry.npmjs.org/maplibre-gl/-/maplibre-gl-6.23.0.tgz",
               "overridden": false,
               "dependencies": {
                 "@mapbox/point-geometry": {
@@ -1024,18 +998,21 @@
                   }
                 },
                 "@maplibre/geojson-vt": {
-                  "version": "7.0.1",
-                  "resolved": "https://registry.npmjs.org/@maplibre/geojson-vt/-/geojson-vt-7.0.1.tgz",
+                  "version": "7.1.1",
+                  "resolved": "https://registry.npmjs.org/@maplibre/geojson-vt/-/geojson-vt-7.1.1.tgz",
                   "overridden": false,
                   "dependencies": {
+                    "@mapbox/point-geometry": {
+                      "version": "1.1.0"
+                    },
                     "kdbush": {
                       "version": "4.1.0"
                     }
                   }
                 },
                 "@maplibre/maplibre-gl-style-spec": {
-                  "version": "26.11.0",
-                  "resolved": "https://registry.npmjs.org/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-26.11.0.tgz",
+                  "version": "27.6.0",
+                  "resolved": "https://registry.npmjs.org/@maplibre/maplibre-gl-style-spec/-/maplibre-gl-style-spec-27.6.0.tgz",
                   "overridden": false,
                   "dependencies": {
                     "@mapbox/jsonlint-lines-primitives": {
@@ -1059,8 +1036,8 @@
                   }
                 },
                 "@maplibre/mlt": {
-                  "version": "1.3.0",
-                  "resolved": "https://registry.npmjs.org/@maplibre/mlt/-/mlt-1.3.0.tgz",
+                  "version": "1.6.1",
+                  "resolved": "https://registry.npmjs.org/@maplibre/mlt/-/mlt-1.6.1.tgz",
                   "overridden": false,
                   "dependencies": {
                     "@mapbox/point-geometry": {
@@ -1069,8 +1046,8 @@
                   }
                 },
                 "@maplibre/vt-pbf": {
-                  "version": "4.3.3",
-                  "resolved": "https://registry.npmjs.org/@maplibre/vt-pbf/-/vt-pbf-4.3.3.tgz",
+                  "version": "4.3.5",
+                  "resolved": "https://registry.npmjs.org/@maplibre/vt-pbf/-/vt-pbf-4.3.5.tgz",
                   "overridden": false,
                   "dependencies": {
                     "@mapbox/point-geometry": {
@@ -1100,8 +1077,8 @@
                   }
                 },
                 "earcut": {
-                  "version": "3.2.4",
-                  "resolved": "https://registry.npmjs.org/earcut/-/earcut-3.2.4.tgz",
+                  "version": "3.2.5",
+                  "resolved": "https://registry.npmjs.org/earcut/-/earcut-3.2.5.tgz",
                   "overridden": false
                 },
                 "gl-matrix": {
@@ -1135,9 +1112,6 @@
                   "version": "2.1.0",
                   "resolved": "https://registry.npmjs.org/potpack/-/potpack-2.1.0.tgz",
                   "overridden": false
-                },
-                "quickselect": {
-                  "version": "3.0.0"
                 },
                 "tinyqueue": {
                   "version": "3.0.0"
@@ -1276,7 +1250,7 @@
           "overridden": false,
           "dependencies": {
             "d3-array": {
-              "version": "3.2.5"
+              "version": "3.2.4"
             },
             "d3-format": {
               "version": "3.1.3",
@@ -1302,7 +1276,7 @@
               "overridden": false,
               "dependencies": {
                 "d3-array": {
-                  "version": "3.2.5"
+                  "version": "3.2.4"
                 }
               }
             }
@@ -1347,425 +1321,13 @@
         }
       }
     },
-    "@dpuse/dpuse-tool-micromark-markdown-parser": {
-      "version": "1.0.113",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-tool-micromark-markdown-parser/-/dpuse-tool-micromark-markdown-parser-1.0.113.tgz",
-      "overridden": false,
-      "dependencies": {
-        "@speed-highlight/core": {
-          "version": "2.2.3",
-          "resolved": "https://registry.npmjs.org/@speed-highlight/core/-/core-2.2.3.tgz",
-          "overridden": false
-        },
-        "micromark-extension-directive": {
-          "version": "4.0.0",
-          "resolved": "https://registry.npmjs.org/micromark-extension-directive/-/micromark-extension-directive-4.0.0.tgz",
-          "overridden": false,
-          "dependencies": {
-            "devlop": {
-              "version": "1.1.0",
-              "resolved": "https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz",
-              "overridden": false,
-              "dependencies": {
-                "dequal": {
-                  "version": "2.0.3",
-                  "resolved": "https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz",
-                  "overridden": false
-                }
-              }
-            },
-            "micromark-factory-space": {
-              "version": "2.1.0",
-              "resolved": "https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.1.0.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-character": {
-                  "version": "2.1.1"
-                },
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-factory-whitespace": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-factory-space": {
-                  "version": "2.1.0"
-                },
-                "micromark-util-character": {
-                  "version": "2.1.1"
-                },
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-util-character": {
-              "version": "2.1.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-util-symbol": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz",
-              "overridden": false
-            },
-            "micromark-util-types": {
-              "version": "2.0.3",
-              "resolved": "https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.3.tgz",
-              "overridden": false
-            },
-            "parse-entities": {
-              "version": "4.0.2",
-              "resolved": "https://registry.npmjs.org/parse-entities/-/parse-entities-4.0.2.tgz",
-              "overridden": false,
-              "dependencies": {
-                "@types/unist": {
-                  "version": "2.0.11",
-                  "resolved": "https://registry.npmjs.org/@types/unist/-/unist-2.0.11.tgz",
-                  "overridden": false
-                },
-                "character-entities-legacy": {
-                  "version": "3.0.0",
-                  "resolved": "https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz",
-                  "overridden": false
-                },
-                "character-reference-invalid": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz",
-                  "overridden": false
-                },
-                "decode-named-character-reference": {
-                  "version": "1.3.0"
-                },
-                "is-alphanumerical": {
-                  "version": "2.0.1"
-                },
-                "is-decimal": {
-                  "version": "2.0.1"
-                },
-                "is-hexadecimal": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/is-hexadecimal/-/is-hexadecimal-2.0.1.tgz",
-                  "overridden": false
-                }
-              }
-            }
-          }
-        },
-        "micromark-extension-gfm-table": {
-          "version": "2.1.2",
-          "resolved": "https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.2.tgz",
-          "overridden": false,
-          "dependencies": {
-            "devlop": {
-              "version": "1.1.0"
-            },
-            "micromark-factory-space": {
-              "version": "2.1.0"
-            },
-            "micromark-util-character": {
-              "version": "2.1.1"
-            },
-            "micromark-util-symbol": {
-              "version": "2.0.1"
-            },
-            "micromark-util-types": {
-              "version": "2.0.3"
-            }
-          }
-        },
-        "micromark": {
-          "version": "4.0.3",
-          "resolved": "https://registry.npmjs.org/micromark/-/micromark-4.0.3.tgz",
-          "overridden": false,
-          "dependencies": {
-            "@types/debug": {
-              "version": "4.1.13",
-              "resolved": "https://registry.npmjs.org/@types/debug/-/debug-4.1.13.tgz",
-              "overridden": false,
-              "dependencies": {
-                "@types/ms": {
-                  "version": "2.1.0",
-                  "resolved": "https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz",
-                  "overridden": false
-                }
-              }
-            },
-            "debug": {
-              "version": "4.4.3"
-            },
-            "decode-named-character-reference": {
-              "version": "1.3.0",
-              "resolved": "https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.3.0.tgz",
-              "overridden": false,
-              "dependencies": {
-                "character-entities": {
-                  "version": "2.0.2"
-                }
-              }
-            },
-            "devlop": {
-              "version": "1.1.0"
-            },
-            "micromark-core-commonmark": {
-              "version": "2.0.4",
-              "resolved": "https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.4.tgz",
-              "overridden": false,
-              "dependencies": {
-                "decode-named-character-reference": {
-                  "version": "1.3.0"
-                },
-                "devlop": {
-                  "version": "1.1.0"
-                },
-                "micromark-factory-destination": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "micromark-util-character": {
-                      "version": "2.1.1"
-                    },
-                    "micromark-util-symbol": {
-                      "version": "2.0.1"
-                    },
-                    "micromark-util-types": {
-                      "version": "2.0.3"
-                    }
-                  }
-                },
-                "micromark-factory-label": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "devlop": {
-                      "version": "1.1.0"
-                    },
-                    "micromark-util-character": {
-                      "version": "2.1.1"
-                    },
-                    "micromark-util-symbol": {
-                      "version": "2.0.1"
-                    },
-                    "micromark-util-types": {
-                      "version": "2.0.3"
-                    }
-                  }
-                },
-                "micromark-factory-space": {
-                  "version": "2.1.0"
-                },
-                "micromark-factory-title": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "micromark-factory-space": {
-                      "version": "2.1.0"
-                    },
-                    "micromark-util-character": {
-                      "version": "2.1.1"
-                    },
-                    "micromark-util-symbol": {
-                      "version": "2.0.1"
-                    },
-                    "micromark-util-types": {
-                      "version": "2.0.3"
-                    }
-                  }
-                },
-                "micromark-factory-whitespace": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-character": {
-                  "version": "2.1.1"
-                },
-                "micromark-util-chunked": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-classify-character": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "micromark-util-character": {
-                      "version": "2.1.1"
-                    },
-                    "micromark-util-symbol": {
-                      "version": "2.0.1"
-                    },
-                    "micromark-util-types": {
-                      "version": "2.0.3"
-                    }
-                  }
-                },
-                "micromark-util-edit-map": {
-                  "version": "1.0.0"
-                },
-                "micromark-util-html-tag-name": {
-                  "version": "2.0.1",
-                  "resolved": "https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz",
-                  "overridden": false
-                },
-                "micromark-util-normalize-identifier": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-resolve-all": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-subtokenize": {
-                  "version": "2.1.0"
-                },
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-factory-space": {
-              "version": "2.1.0"
-            },
-            "micromark-util-character": {
-              "version": "2.1.1"
-            },
-            "micromark-util-chunked": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                }
-              }
-            },
-            "micromark-util-combine-extensions": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-chunked": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-util-decode-numeric-character-reference": {
-              "version": "2.0.2",
-              "resolved": "https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                }
-              }
-            },
-            "micromark-util-edit-map": {
-              "version": "1.0.0",
-              "resolved": "https://registry.npmjs.org/micromark-util-edit-map/-/micromark-util-edit-map-1.0.0.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-util-encode": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz",
-              "overridden": false
-            },
-            "micromark-util-normalize-identifier": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                }
-              }
-            },
-            "micromark-util-resolve-all": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-util-sanitize-uri": {
-              "version": "2.0.1",
-              "resolved": "https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz",
-              "overridden": false,
-              "dependencies": {
-                "micromark-util-character": {
-                  "version": "2.1.1"
-                },
-                "micromark-util-encode": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                }
-              }
-            },
-            "micromark-util-subtokenize": {
-              "version": "2.1.0",
-              "resolved": "https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz",
-              "overridden": false,
-              "dependencies": {
-                "devlop": {
-                  "version": "1.1.0"
-                },
-                "micromark-util-chunked": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-symbol": {
-                  "version": "2.0.1"
-                },
-                "micromark-util-types": {
-                  "version": "2.0.3"
-                }
-              }
-            },
-            "micromark-util-symbol": {
-              "version": "2.0.1"
-            },
-            "micromark-util-types": {
-              "version": "2.0.3"
-            }
-          }
-        }
-      }
-    },
     "@dpuse/dpuse-tool-phoria2-visualiser": {
-      "version": "1.0.14",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-tool-phoria2-visualiser/-/dpuse-tool-phoria2-visualiser-1.0.14.tgz",
+      "version": "1.0.15",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-tool-phoria2-visualiser/-/dpuse-tool-phoria2-visualiser-1.0.15.tgz",
       "overridden": false,
       "dependencies": {
         "@dpuse/dpuse-shared": {
-          "version": "1.0.282"
+          "version": "1.0.283"
         },
         "phoria2": {
           "version": "1.16.0",

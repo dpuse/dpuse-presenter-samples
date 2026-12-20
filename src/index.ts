@@ -1,10 +1,10 @@
 // ── DPUse Framework
-import { loadTool } from '@dpuse/dpuse-shared';
-import type { ComponentReferenceConfig, LocalisedReference, PresentationConfig, PresenterConfig, PresenterInterface, ToolConfig } from '@dpuse/dpuse-shared';
+import type { ComponentReferenceConfig, HighlightingMarkdownParserInterface } from '@dpuse/dpuse-shared';
+import { loadTool, type ToolConfig } from '@dpuse/dpuse-shared';
+import type { LocalisedReference, PresentationConfig, PresenterConfig, PresenterInterface } from '@dpuse/dpuse-shared';
 
 // ── DPUse Tools
 import type { Tool as D3Tool } from '@dpuse/dpuse-tool-d3-visualiser';
-import type { Tool as MicromarkTool } from '@dpuse/dpuse-tool-micromark-markdown-parser';
 import type { Tool as Phoria2Tool, Phoria2View } from '@dpuse/dpuse-tool-phoria2-visualiser';
 
 // ── Data
@@ -22,7 +22,7 @@ export class Presenter implements PresenterInterface {
     readonly toolConfigs;
 
     d3Tool?: D3Tool;
-    micromarkTool?: MicromarkTool;
+    micromarkTool?: HighlightingMarkdownParserInterface;
     phoria2Tool?: Phoria2Tool;
     phoria2View?: Phoria2View | undefined; // The phoria2 sample on screen, which holds a WebGL context until it is destroyed.
 
@@ -55,8 +55,8 @@ export class Presenter implements PresenterInterface {
         const processedMarkdown = presentation.content.replaceAll('{{label}}', () => presentationLabel);
 
         // Render markdown to HTML.
-        this.micromarkTool ??= await loadTool<MicromarkTool>(this.toolConfigs, 'micromark-markdown-parser');
-        const html = await this.micromarkTool.render(processedMarkdown, { directives: true, tables: true });
+        this.micromarkTool ??= await loadTool<HighlightingMarkdownParserInterface>(this.toolConfigs, 'micromark-markdown-parser');
+        const html = this.micromarkTool.render(processedMarkdown, { directives: true, tables: true });
         renderTo.innerHTML = this.sanitizeHTML(html);
         // colorModeId is passed explicitly (rather than relying on the tool's own state) because micromarkTool is
         // lazily created above: any setColorMode() call received before this instance existed never reached it, so

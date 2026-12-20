@@ -43,7 +43,7 @@ function createReference(path: string): never {
 describe('Presenter', () => {
     beforeEach(() => {
         vi.clearAllMocks();
-        tools.micromark.render.mockResolvedValue('<h1>Sample</h1><script>alert(1)</script>');
+        tools.micromark.render.mockReturnValue('<h1>Sample</h1><script>alert(1)</script>');
     });
 
     it('lists the presentations in its config', () => {
